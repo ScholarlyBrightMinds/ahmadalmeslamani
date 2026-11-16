@@ -4,7 +4,7 @@
     "authors": "O Mohamed Ibrahim, R M. Ibrahim, A Z. Al Meslamani, et al",
     "venue": "Journal of Telemedicine and Telecare, 2020",
     "year": "2020",
-    "cited_by": 84,
+    "cited_by": 86,
     "link": "https://doi.org/10.1177/1357633x20964347",
     "author_id": "usUecnoAAAAJ"
   },
@@ -13,17 +13,8 @@
     "authors": "O Mohamed Ibrahim, R M. Ibrahim, D H. Abdel‐Qader, et al",
     "venue": "Telemedicine Journal and e-Health, 2020",
     "year": "2020",
-    "cited_by": 77,
+    "cited_by": 79,
     "link": "https://doi.org/10.1089/tmj.2020.0283",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Machine learning in infectious diseases: potential applications and limitations",
-    "authors": "A Z. Al Meslamani, I Sobrino, J de la Fuente",
-    "venue": "Annals of Medicine, 2024",
-    "year": "2024",
-    "cited_by": 75,
-    "link": "https://doi.org/10.1080/07853890.2024.2362869",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -31,8 +22,17 @@
     "authors": "A Z. Al Meslamani",
     "venue": "Journal of Medical Economics, 2023",
     "year": "2023",
-    "cited_by": 74,
+    "cited_by": 77,
     "link": "https://doi.org/10.1080/13696998.2023.2249757",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Machine learning in infectious diseases: potential applications and limitations",
+    "authors": "A Z. Al Meslamani, I Sobrino, J de la Fuente",
+    "venue": "Annals of Medicine, 2024",
+    "year": "2024",
+    "cited_by": 76,
+    "link": "https://doi.org/10.1080/07853890.2024.2362869",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -49,7 +49,7 @@
     "authors": "Z Jaber Kharaba, N Sammani, S Ashour, et al",
     "venue": "Journal of Nutrition and Metabolism, 2022",
     "year": "2022",
-    "cited_by": 47,
+    "cited_by": 48,
     "link": "https://doi.org/10.1155/2022/5762299",
     "author_id": "usUecnoAAAAJ"
   },
@@ -58,7 +58,7 @@
     "authors": "A Z. Al Meslamani",
     "venue": "Expert Opinion on Drug Safety, 2023",
     "year": "2023",
-    "cited_by": 46,
+    "cited_by": 47,
     "link": "https://doi.org/10.1080/14740338.2023.2224558",
     "author_id": "usUecnoAAAAJ"
   },
@@ -85,17 +85,8 @@
     "authors": "D H. Abdel‐Qader, A Z. Al Meslamani, P J Lewis, et al",
     "venue": "International Journal of Clinical Pharmacy, 2020",
     "year": "2020",
-    "cited_by": 44,
+    "cited_by": 45,
     "link": "https://doi.org/10.1007/s11096-020-01126-w",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "An emergency plan for management of COVID‐19 patients in rural areas",
-    "authors": "A Z. Al Meslamani, A B. Kassem, N A. El‐Bassiouny, et al",
-    "venue": "International Journal of Clinical Practice, 2021",
-    "year": "2021",
-    "cited_by": 40,
-    "link": "https://doi.org/10.1111/ijcp.14563",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -103,8 +94,17 @@
     "authors": "O Mohamed Ibrahim, R M. Ibrahim, A Z. Al Meslamani, et al",
     "venue": "Pharmacy Practice, 2020",
     "year": "2020",
-    "cited_by": 39,
+    "cited_by": 42,
     "link": "https://doi.org/10.18549/pharmpract.2020.4.2111",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "An emergency plan for management of COVID‐19 patients in rural areas",
+    "authors": "A Z. Al Meslamani, A B. Kassem, N A. El‐Bassiouny, et al",
+    "venue": "International Journal of Clinical Practice, 2021",
+    "year": "2021",
+    "cited_by": 41,
+    "link": "https://doi.org/10.1111/ijcp.14563",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -112,8 +112,17 @@
     "authors": "A Z. Al Meslamani",
     "venue": "Journal of Medical Economics, 2023",
     "year": "2023",
-    "cited_by": 34,
+    "cited_by": 35,
     "link": "https://doi.org/10.1080/13696998.2023.2285186",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Pharmacists-physicians collaborative intervention to reduce vaccine hesitancy and resistance: A randomized controlled trial",
+    "authors": "D H. Abdel‐Qader, W Ahmad Hayajneh, A Albassam, et al",
+    "venue": "Vaccine X, 2021",
+    "year": "2021",
+    "cited_by": 34,
+    "link": "https://doi.org/10.1016/j.jvacx.2021.100135",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -126,12 +135,12 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Pharmacists-physicians collaborative intervention to reduce vaccine hesitancy and resistance: A randomized controlled trial",
-    "authors": "D H. Abdel‐Qader, W Ahmad Hayajneh, A Albassam, et al",
-    "venue": "Vaccine X, 2021",
+    "title": "Virtual pharmacist interventions on abuse of over-the-counter medications during COVID-19 versus traditional pharmacist interventions",
+    "authors": "N Al Mazrouei, R M. Ibrahim, A Z. Al Meslamani, et al",
+    "venue": "Journal of the American Pharmacists Association, 2021",
     "year": "2021",
     "cited_by": 32,
-    "link": "https://doi.org/10.1016/j.jvacx.2021.100135",
+    "link": "https://doi.org/10.1016/j.japh.2021.02.003",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -144,20 +153,11 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Virtual pharmacist interventions on abuse of over-the-counter medications during COVID-19 versus traditional pharmacist interventions",
-    "authors": "N Al Mazrouei, R M. Ibrahim, A Z. Al Meslamani, et al",
-    "venue": "Journal of the American Pharmacists Association, 2021",
-    "year": "2021",
-    "cited_by": 31,
-    "link": "https://doi.org/10.1016/j.japh.2021.02.003",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Antibiotic resistance in low- and middle-income countries: current practices and its global implications",
     "authors": "A Z. Al Meslamani",
     "venue": "Expert Review of Anti-infective Therapy, 2023",
     "year": "2023",
-    "cited_by": 27,
+    "cited_by": 28,
     "link": "https://doi.org/10.1080/14787210.2023.2268835",
     "author_id": "usUecnoAAAAJ"
   },
@@ -166,7 +166,7 @@
     "authors": "D H. Abdel‐Qader, A Z. Al Meslamani, A A. El-Shara, et al",
     "venue": "Journal of Pharmaceutical Health Services Research, 2020",
     "year": "2020",
-    "cited_by": 27,
+    "cited_by": 28,
     "link": "https://doi.org/10.1111/jphs.12376",
     "author_id": "usUecnoAAAAJ"
   },
@@ -175,7 +175,7 @@
     "authors": "D H. Abdel‐Qader, A Z. Al Meslamani",
     "venue": "Journal of Community Health, 2020",
     "year": "2020",
-    "cited_by": 26,
+    "cited_by": 28,
     "link": "https://doi.org/10.1007/s10900-020-00896-8",
     "author_id": "usUecnoAAAAJ"
   },
@@ -186,6 +186,15 @@
     "year": "2021",
     "cited_by": 26,
     "link": "https://doi.org/10.1007/s10900-021-00969-2",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "The impact of telepharmacy on hypertension management in the United Arab Emirates",
+    "authors": "O Mohamed Ibrahim, A Z. Al Meslamani, R M. Ibrahim, et al",
+    "venue": "Pharmacy Practice, 2022",
+    "year": "2022",
+    "cited_by": 26,
+    "link": "https://doi.org/10.18549/pharmpract.2022.4.2734",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -202,17 +211,8 @@
     "authors": "D H. Abdel‐Qader, A Albassam, N Saadi Ismael, et al",
     "venue": "Journal of Pharmacy & Pharmacognosy Research, 2020",
     "year": "2020",
-    "cited_by": 24,
+    "cited_by": 25,
     "link": "https://doi.org/10.56499/jppres20.902_8.6.525",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Medication errors during a pandemic: what have we learnt?",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Expert Opinion on Drug Safety, 2023",
-    "year": "2023",
-    "cited_by": 24,
-    "link": "https://doi.org/10.1080/14740338.2023.2181954",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -220,8 +220,26 @@
     "authors": "A Z. Al Meslamani",
     "venue": "Journal of Medical Economics, 2024",
     "year": "2024",
-    "cited_by": 24,
+    "cited_by": 25,
     "link": "https://doi.org/10.1080/13696998.2024.2302254",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Medication errors during a pandemic: what have we learnt?",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Expert Opinion on Drug Safety, 2023",
+    "year": "2023",
+    "cited_by": 23,
+    "link": "https://doi.org/10.1080/14740338.2023.2181954",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "What has changed in the pharmaceutical care after COVID-19: Pharmacists’ perspective",
+    "authors": "Z Jaber Kharaba, S A. Moutraji, R A Al Khawaldeh, et al",
+    "venue": "Pharmacy Practice, 2022",
+    "year": "2022",
+    "cited_by": 23,
+    "link": "https://doi.org/10.18549/pharmpract.2022.2.2656",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -231,24 +249,6 @@
     "year": "2024",
     "cited_by": 22,
     "link": "https://doi.org/10.1080/13696998.2024.2315864",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "The impact of telepharmacy on hypertension management in the United Arab Emirates",
-    "authors": "O Mohamed Ibrahim, A Z. Al Meslamani, R M. Ibrahim, et al",
-    "venue": "Pharmacy Practice, 2022",
-    "year": "2022",
-    "cited_by": 22,
-    "link": "https://doi.org/10.18549/pharmpract.2022.4.2734",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "What has changed in the pharmaceutical care after COVID-19: Pharmacists’ perspective",
-    "authors": "Z Jaber Kharaba, S A. Moutraji, R A Al Khawaldeh, et al",
-    "venue": "Pharmacy Practice, 2022",
-    "year": "2022",
-    "cited_by": 22,
-    "link": "https://doi.org/10.18549/pharmpract.2022.2.2656",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -267,6 +267,15 @@
     "year": "2023",
     "cited_by": 20,
     "link": "https://doi.org/10.1080/13696998.2023.2266955",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Policy solutions for medication non-adherence: what can governments do?",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Expert Review of Pharmacoeconomics & Outcomes Research, 2024",
+    "year": "2024",
+    "cited_by": 20,
+    "link": "https://doi.org/10.1080/14737167.2024.2321242",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -315,15 +324,6 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Policy solutions for medication non-adherence: what can governments do?",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Expert Review of Pharmacoeconomics & Outcomes Research, 2024",
-    "year": "2024",
-    "cited_by": 18,
-    "link": "https://doi.org/10.1080/14737167.2024.2321242",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Real-World Effectiveness of Four Types of COVID-19 Vaccines",
     "authors": "D H. Abdel‐Qader, H Abdel-Qader, J Silverthorne, et al",
     "venue": "Vaccines, 2023",
@@ -346,7 +346,7 @@
     "authors": "A Z. Al Meslamani, M F. Bostanudin",
     "venue": "Expert Opinion on Biological Therapy, 2023",
     "year": "2023",
-    "cited_by": 15,
+    "cited_by": 16,
     "link": "https://doi.org/10.1080/14712598.2023.2276288",
     "author_id": "usUecnoAAAAJ"
   },
@@ -369,21 +369,21 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "Management of polypharmacy through deprescribing in older patients: a review of the role of AI tools",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Expert Review of Clinical Pharmacology, 2025",
+    "year": "2025",
+    "cited_by": 14,
+    "link": "https://doi.org/10.1080/17512433.2025.2519648",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "Short and long-term economic implications of biosimilars",
     "authors": "A Z. Al Meslamani",
     "venue": "Expert Opinion on Biological Therapy, 2024",
     "year": "2024",
     "cited_by": 14,
     "link": "https://doi.org/10.1080/14712598.2024.2307353",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Adverse drug event reporting among women: uncovering disparities in underserved communities",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Expert Opinion on Drug Safety, 2024",
-    "year": "2024",
-    "cited_by": 13,
-    "link": "https://doi.org/10.1080/14740338.2024.2337745",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -405,12 +405,12 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Management of polypharmacy through deprescribing in older patients: a review of the role of AI tools",
+    "title": "Adverse drug event reporting among women: uncovering disparities in underserved communities",
     "authors": "A Z. Al Meslamani",
-    "venue": "Expert Review of Clinical Pharmacology, 2025",
-    "year": "2025",
-    "cited_by": 13,
-    "link": "https://doi.org/10.1080/17512433.2025.2519648",
+    "venue": "Expert Opinion on Drug Safety, 2024",
+    "year": "2024",
+    "cited_by": 12,
+    "link": "https://doi.org/10.1080/14740338.2024.2337745",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -420,6 +420,15 @@
     "year": "2024",
     "cited_by": 12,
     "link": "https://doi.org/10.1080/13696998.2024.2310466",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Barriers to digital endpoints in data collection in low and middle-income countries",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Expert Review of Pharmacoeconomics & Outcomes Research, 2024",
+    "year": "2024",
+    "cited_by": 11,
+    "link": "https://doi.org/10.1080/14737167.2024.2331047",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -447,15 +456,6 @@
     "year": "2024",
     "cited_by": 11,
     "link": "https://doi.org/10.1080/20523211.2024.2372040",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Barriers to digital endpoints in data collection in low and middle-income countries",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Expert Review of Pharmacoeconomics & Outcomes Research, 2024",
-    "year": "2024",
-    "cited_by": 10,
-    "link": "https://doi.org/10.1080/14737167.2024.2331047",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -576,6 +576,15 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "Knowledge, Attitudes, and Practices (KAP) of community pharmacists regarding antibiotic use and resistance: a cross-sectional study from the United Arab Emirates",
+    "authors": "T Qudah, M Ahmad Alameri, A M. Alqudah, et al",
+    "venue": "International Journal of Environmental Health Research, 2024",
+    "year": "2024",
+    "cited_by": 6,
+    "link": "https://doi.org/10.1080/09603123.2024.2339534",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "Utilization, perceived benefits and concerns regarding robotic technologies among community pharmacists",
     "authors": "A S. Jarab, A Z. Al Meslamani, W A. Al-Qerem, et al",
     "venue": "Future Science OA, 2025",
@@ -630,15 +639,6 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Knowledge, Attitudes, and Practices (KAP) of community pharmacists regarding antibiotic use and resistance: a cross-sectional study from the United Arab Emirates",
-    "authors": "T Qudah, M Ahmad Alameri, A M. Alqudah, et al",
-    "venue": "International Journal of Environmental Health Research, 2024",
-    "year": "2024",
-    "cited_by": 5,
-    "link": "https://doi.org/10.1080/09603123.2024.2339534",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Strategies for reducing chronic disease burden during pandemics",
     "authors": "A Z. Al Meslamani",
     "venue": "Current Medical Research and Opinion, 2023",
@@ -654,6 +654,15 @@
     "year": "2022",
     "cited_by": 5,
     "link": "https://doi.org/10.56499/jppres21.1182_10.1.147",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "The Role of Pharmacists in Public Health and Disease Prevention: What Do We Know?",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Clinical Pharmacy Connect, 2025",
+    "year": "2025",
+    "cited_by": 5,
+    "link": "https://doi.org/10.69709/cpc.2025.113833",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -810,12 +819,12 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "The Role of Pharmacists in Public Health and Disease Prevention: What Do We Know?",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Clinical Pharmacy Connect, 2025",
-    "year": "2025",
+    "title": "Pharmacokinetic interaction of rosuvastatin with artichoke (Cynara scolymus L.) leaf extract in rats",
+    "authors": "A M. Al Masalmeh, E Mallah, K Mansoor, et al",
+    "venue": "Journal of Applied Pharmaceutical Science, 2023",
+    "year": "2023",
     "cited_by": 3,
-    "link": "https://doi.org/10.69709/cpc.2025.113833",
+    "link": "https://doi.org/10.7324/japs.2023.116608",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -882,15 +891,6 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Pharmacokinetic interaction of rosuvastatin with artichoke (Cynara scolymus L.) leaf extract in rats",
-    "authors": "A M. Al Masalmeh, E Mallah, K Mansoor, et al",
-    "venue": "Journal of Applied Pharmaceutical Science, 2023",
-    "year": "2023",
-    "cited_by": 2,
-    "link": "https://doi.org/10.7324/japs.2023.116608",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Spatially resolved airway niches: mapping epithelial–immune microenvironments in asthma",
     "authors": "M Sakkal, A S. Jarab, A Z. Al Meslamani",
     "venue": "Expert Review of Respiratory Medicine, 2025",
@@ -933,6 +933,15 @@
     "year": "2024",
     "cited_by": 2,
     "link": "https://doi.org/10.1080/14740338.2024.2305368",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Advances in type 2-high asthma therapy: what remains missing?",
+    "authors": "A Z. Al Meslamani, A S. Jarab, A Elrefae",
+    "venue": "Expert Review of Respiratory Medicine, 2025",
+    "year": "2025",
+    "cited_by": 1,
+    "link": "https://doi.org/10.1080/17476348.2025.2569844",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -1089,15 +1098,6 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Advances in type 2-high asthma therapy: what remains missing?",
-    "authors": "A Z. Al Meslamani, A S. Jarab, A Elrefae",
-    "venue": "Expert Review of Respiratory Medicine, 2025",
-    "year": "2025",
-    "cited_by": 0,
-    "link": "https://doi.org/10.1080/17476348.2025.2569844",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Antibiotic use and awareness of antimicrobial resistance among undergraduate pharmacy students: Assessing awareness, misconceptions and reported practices",
     "authors": "A S Jarab, F Jarab, W Al Qerem, et al",
     "venue": "Pharmacy Practice, 2026",
@@ -1176,6 +1176,15 @@
     "year": "2026",
     "cited_by": 0,
     "link": "https://doi.org/10.1080/17576180.2026.2732419",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "From consent forms to social media: a proposed framework for digital nocebo responses in chronic pain management with emphasis on headache",
+    "authors": "A Z. Al Meslamani, A S. Jarab, K Ahmed Al Marshoodi",
+    "venue": "Pain Management, 2026",
+    "year": "2026",
+    "cited_by": 0,
+    "link": "https://doi.org/10.1080/17581869.2026.2761399",
     "author_id": "usUecnoAAAAJ"
   },
   {
