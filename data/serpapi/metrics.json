@@ -1,22 +1,22 @@
 {
   "total_documents": 144,
-  "total_citations": 1740,
-  "h_index": 25,
+  "total_citations": 1954,
+  "h_index": 26,
   "author_id": "usUecnoAAAAJ",
   "source": "open_indexes",
-  "last_updated": "2026-11-16T13:26:37Z",
+  "last_updated": "2026-11-23T15:46:46Z",
   "sources": {
     "openalex": {
       "papers": 147,
-      "citations": 1735
+      "citations": 1954
     },
     "crossref": {
       "papers": 144,
-      "citations": 1333
+      "citations": 1343
     },
     "semantic_scholar": {
-      "papers": 144,
-      "citations": 1380
+      "papers": 0,
+      "citations": 0
     },
     "carried_forward": 0,
     "excluded_non_papers": 0
