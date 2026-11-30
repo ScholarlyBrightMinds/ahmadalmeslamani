@@ -4,7 +4,7 @@
     "authors": "O Mohamed Ibrahim, R M. Ibrahim, A Z. Al Meslamani, et al",
     "venue": "Journal of Telemedicine and Telecare, 2020",
     "year": "2020",
-    "cited_by": 103,
+    "cited_by": 104,
     "link": "https://doi.org/10.1177/1357633x20964347",
     "author_id": "usUecnoAAAAJ"
   },
@@ -13,7 +13,7 @@
     "authors": "O Mohamed Ibrahim, R M. Ibrahim, D H. Abdel‐Qader, et al",
     "venue": "Telemedicine Journal and e-Health, 2021",
     "year": "2021",
-    "cited_by": 91,
+    "cited_by": 90,
     "link": "https://doi.org/10.1089/tmj.2020.0283",
     "author_id": "usUecnoAAAAJ"
   },
@@ -31,7 +31,7 @@
     "authors": "A Z. Al Meslamani, I Sobrino, J de la Fuente",
     "venue": "Annals of Medicine, 2024",
     "year": "2024",
-    "cited_by": 85,
+    "cited_by": 86,
     "link": "https://doi.org/10.1080/07853890.2024.2362869",
     "author_id": "usUecnoAAAAJ"
   },
@@ -40,8 +40,17 @@
     "authors": "A Z. Al Meslamani",
     "venue": "Journal of Medical Economics, 2023",
     "year": "2023",
-    "cited_by": 58,
+    "cited_by": 60,
     "link": "https://doi.org/10.1080/13696998.2023.2249758",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Caffeine Consumption among Various University Students in the UAE, Exploring the Frequencies, Different Sources and Reporting Adverse Effects and Withdrawal Symptoms",
+    "authors": "Z Jaber Kharaba, N Sammani, S Ashour, et al",
+    "venue": "Journal of Nutrition and Metabolism, 2022",
+    "year": "2022",
+    "cited_by": 59,
+    "link": "https://doi.org/10.1155/2022/5762299",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -51,15 +60,6 @@
     "year": "2023",
     "cited_by": 57,
     "link": "https://doi.org/10.1080/13696998.2023.2265245",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Caffeine Consumption among Various University Students in the UAE, Exploring the Frequencies, Different Sources and Reporting Adverse Effects and Withdrawal Symptoms",
-    "authors": "Z Jaber Kharaba, N Sammani, S Ashour, et al",
-    "venue": "Journal of Nutrition and Metabolism, 2022",
-    "year": "2022",
-    "cited_by": 57,
-    "link": "https://doi.org/10.1155/2022/5762299",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -76,7 +76,7 @@
     "authors": "O Mohamed Ibrahim, R M. Ibrahim, A Z. Al Meslamani, et al",
     "venue": "Pharmacy Practice, 2020",
     "year": "2020",
-    "cited_by": 52,
+    "cited_by": 53,
     "link": "https://doi.org/10.18549/pharmpract.2020.4.2111",
     "author_id": "usUecnoAAAAJ"
   },
@@ -94,7 +94,7 @@
     "authors": "D H. Abdel‐Qader, A Z. Al Meslamani, P J Lewis, et al",
     "venue": "International Journal of Clinical Pharmacy, 2020",
     "year": "2020",
-    "cited_by": 47,
+    "cited_by": 48,
     "link": "https://doi.org/10.1007/s11096-020-01126-w",
     "author_id": "usUecnoAAAAJ"
   },
@@ -117,6 +117,15 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "Pharmacists-physicians collaborative intervention to reduce vaccine hesitancy and resistance: A randomized controlled trial",
+    "authors": "D H. Abdel‐Qader, W Ahmad Hayajneh, A Albassam, et al",
+    "venue": "Vaccine X, 2021",
+    "year": "2021",
+    "cited_by": 36,
+    "link": "https://doi.org/10.1016/j.jvacx.2021.100135",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "The Role of Clinical Pharmacy in Preventing Prescribing Errors in the Emergency Department of a Governmental Hospital in Jordan: A Pre-Post Study",
     "authors": "D H. Abdel‐Qader, N Saadi Ismael, A Z. Al Meslamani, et al",
     "venue": "Hospital Pharmacy, 2020",
@@ -127,7 +136,7 @@
   },
   {
     "title": "The evolving role of community pharmacists during COVID-19 in the UAE; assessing preparedness and knowledge",
-    "authors": "N Al Mazrouei, R M. Ibrahim, A Z. Al Meslamani, et al",
+    "authors": "N Rashed Al Mazrouei, R M. Ibrahim, A Z. Al Meslamani, et al",
     "venue": "International Journal of Pharmacy Practice, 2020",
     "year": "2020",
     "cited_by": 35,
@@ -136,7 +145,7 @@
   },
   {
     "title": "Virtual pharmacist interventions on abuse of over-the-counter medications during COVID-19 versus traditional pharmacist interventions",
-    "authors": "N Al Mazrouei, R M. Ibrahim, A Z. Al Meslamani, et al",
+    "authors": "N Rashed Al Mazrouei, R M. Ibrahim, A Z. Al Meslamani, et al",
     "venue": "Journal of the American Pharmacists Association, 2021",
     "year": "2021",
     "cited_by": 35,
@@ -144,12 +153,21 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Pharmacists-physicians collaborative intervention to reduce vaccine hesitancy and resistance: A randomized controlled trial",
-    "authors": "D H. Abdel‐Qader, W Ahmad Hayajneh, A Albassam, et al",
-    "venue": "Vaccine X, 2021",
+    "title": "Knowledge, Attitudes, and Practices Concerning Breast Cancer and Self Examination Among Females in UAE",
+    "authors": "Z Jaber Kharaba, M Ali Buabeid, A Ramadan, et al",
+    "venue": "Journal of Community Health, 2021",
     "year": "2021",
-    "cited_by": 34,
-    "link": "https://doi.org/10.1016/j.jvacx.2021.100135",
+    "cited_by": 33,
+    "link": "https://doi.org/10.1007/s10900-021-00969-2",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Herbal medicine use in the Jordanian population: A nationally representative cross-sectional survey",
+    "authors": "D H. Abdel‐Qader, A Albassam, N Saadi Ismael, et al",
+    "venue": "Journal of Pharmacy & Pharmacognosy Research, 2020",
+    "year": "2020",
+    "cited_by": 32,
+    "link": "https://doi.org/10.56499/jppres20.902_8.6.525",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -162,29 +180,11 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Knowledge, Attitudes, and Practices Concerning Breast Cancer and Self Examination Among Females in UAE",
-    "authors": "Z Jaber Kharaba, M Ali Buabeid, A Ramadan, et al",
-    "venue": "Journal of Community Health, 2021",
-    "year": "2021",
-    "cited_by": 32,
-    "link": "https://doi.org/10.1007/s10900-021-00969-2",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Herbal medicine use in the Jordanian population: A nationally representative cross-sectional survey",
-    "authors": "D H. Abdel‐Qader, A Albassam, N Saadi Ismael, et al",
-    "venue": "Journal of Pharmacy & Pharmacognosy Research, 2020",
-    "year": "2020",
-    "cited_by": 31,
-    "link": "https://doi.org/10.56499/jppres20.902_8.6.525",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "The impact of telepharmacy on hypertension management in the United Arab Emirates",
     "authors": "O Mohamed Ibrahim, A Z. Al Meslamani, R M. Ibrahim, et al",
     "venue": "Pharmacy Practice, 2022",
     "year": "2022",
-    "cited_by": 31,
+    "cited_by": 32,
     "link": "https://doi.org/10.18549/pharmpract.2022.4.2734",
     "author_id": "usUecnoAAAAJ"
   },
@@ -193,7 +193,7 @@
     "authors": "A Z. Al Meslamani",
     "venue": "Expert Review of Anti-infective Therapy, 2023",
     "year": "2023",
-    "cited_by": 29,
+    "cited_by": 30,
     "link": "https://doi.org/10.1080/14787210.2023.2268835",
     "author_id": "usUecnoAAAAJ"
   },
@@ -207,6 +207,15 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "What has changed in the pharmaceutical care after COVID-19: Pharmacists’ perspective",
+    "authors": "Z Jaber Kharaba, S A. Moutraji, R A Al Khawaldeh, et al",
+    "venue": "Pharmacy Practice, 2022",
+    "year": "2022",
+    "cited_by": 28,
+    "link": "https://doi.org/10.18549/pharmpract.2022.2.2656",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "Insights into artificial intelligence utilisation in drug discovery",
     "authors": "A Abou Hajal, A Z. Al Meslamani",
     "venue": "Journal of Medical Economics, 2024",
@@ -216,20 +225,11 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "What has changed in the pharmaceutical care after COVID-19: Pharmacists’ perspective",
-    "authors": "Z Jaber Kharaba, S A. Moutraji, R A Al Khawaldeh, et al",
-    "venue": "Pharmacy Practice, 2022",
-    "year": "2022",
-    "cited_by": 26,
-    "link": "https://doi.org/10.18549/pharmpract.2022.2.2656",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Why are digital health policies crucial?",
     "authors": "A Z. Al Meslamani",
     "venue": "Journal of Medical Economics, 2024",
     "year": "2024",
-    "cited_by": 26,
+    "cited_by": 27,
     "link": "https://doi.org/10.1080/13696998.2024.2302254",
     "author_id": "usUecnoAAAAJ"
   },
@@ -252,11 +252,20 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "Gaps in digital health policies: an insight into the current landscape",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Journal of Medical Economics, 2023",
+    "year": "2023",
+    "cited_by": 24,
+    "link": "https://doi.org/10.1080/13696998.2023.2266955",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "Medication errors during a pandemic: what have we learnt?",
     "authors": "A Z. Al Meslamani",
     "venue": "Expert Opinion on Drug Safety, 2023",
     "year": "2023",
-    "cited_by": 25,
+    "cited_by": 24,
     "link": "https://doi.org/10.1080/14740338.2023.2181954",
     "author_id": "usUecnoAAAAJ"
   },
@@ -267,15 +276,6 @@
     "year": "2023",
     "cited_by": 24,
     "link": "https://doi.org/10.1080/23808993.2023.2292988",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Gaps in digital health policies: an insight into the current landscape",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Journal of Medical Economics, 2023",
-    "year": "2023",
-    "cited_by": 23,
-    "link": "https://doi.org/10.1080/13696998.2023.2266955",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -301,7 +301,7 @@
     "authors": "A Z. Al Meslamani",
     "venue": "Expert Review of Pharmacoeconomics & Outcomes Research, 2024",
     "year": "2024",
-    "cited_by": 20,
+    "cited_by": 21,
     "link": "https://doi.org/10.1080/14737167.2024.2321242",
     "author_id": "usUecnoAAAAJ"
   },
@@ -355,7 +355,7 @@
     "authors": "A Z. Al Meslamani, M F. Bostanudin",
     "venue": "Expert Opinion on Biological Therapy, 2023",
     "year": "2023",
-    "cited_by": 16,
+    "cited_by": 17,
     "link": "https://doi.org/10.1080/14712598.2023.2276288",
     "author_id": "usUecnoAAAAJ"
   },
@@ -364,7 +364,7 @@
     "authors": "A Z. Al Meslamani, A Abou Hajal",
     "venue": "Expert Opinion on Drug Metabolism & Toxicology, 2025",
     "year": "2025",
-    "cited_by": 16,
+    "cited_by": 17,
     "link": "https://doi.org/10.1080/17425255.2025.2551724",
     "author_id": "usUecnoAAAAJ"
   },
@@ -396,21 +396,30 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "Are we aware of stroke risk factors and warning signs amid COVID-19? Knowledge and attitude towards risk-factors, signs and symptoms of stroke among the UAE population during COVID-19 pandemic: A cross-sectional study",
+    "authors": "A Ramadan, Z Jaber Kharaba, R Ghemrawi, et al",
+    "venue": "F1000Research, 2023",
+    "year": "2023",
+    "cited_by": 13,
+    "link": "https://doi.org/10.12688/f1000research.129873.2",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Challenges in health economics research: insights from real-world examples",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Journal of Medical Economics, 2024",
+    "year": "2024",
+    "cited_by": 13,
+    "link": "https://doi.org/10.1080/13696998.2024.2310466",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "Adverse drug event reporting among women: uncovering disparities in underserved communities",
     "authors": "A Z. Al Meslamani",
     "venue": "Expert Opinion on Drug Safety, 2024",
     "year": "2024",
     "cited_by": 12,
     "link": "https://doi.org/10.1080/14740338.2024.2337745",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Are we aware of stroke risk factors and warning signs amid COVID-19? Knowledge and attitude towards risk-factors, signs and symptoms of stroke among the UAE population during COVID-19 pandemic: A cross-sectional study",
-    "authors": "A Ramadan, Z Jaber Kharaba, R Ghemrawi, et al",
-    "venue": "F1000Research, 2023",
-    "year": "2023",
-    "cited_by": 12,
-    "link": "https://doi.org/10.12688/f1000research.129873.2",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -423,12 +432,21 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Challenges in health economics research: insights from real-world examples",
+    "title": "How does sleep influence asthma through immunity?",
     "authors": "A Z. Al Meslamani",
-    "venue": "Journal of Medical Economics, 2024",
+    "venue": "Expert Review of Clinical Immunology, 2023",
+    "year": "2023",
+    "cited_by": 12,
+    "link": "https://doi.org/10.1080/1744666x.2023.2284213",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "The pharmacists’ interventions after a Drug and Therapeutics Committee (DTC) establishment during the COVID-19 pandemic",
+    "authors": "A B. Kassem, A Z. Al Meslamani, D H. Elmaghraby, et al",
+    "venue": "Journal of Pharmaceutical Policy and Practice, 2024",
     "year": "2024",
     "cited_by": 12,
-    "link": "https://doi.org/10.1080/13696998.2024.2310466",
+    "link": "https://doi.org/10.1080/20523211.2024.2372040",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -441,15 +459,6 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "How does sleep influence asthma through immunity?",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Expert Review of Clinical Immunology, 2023",
-    "year": "2023",
-    "cited_by": 11,
-    "link": "https://doi.org/10.1080/1744666x.2023.2284213",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Papain-Decorated Mucopenetrating SEDDS: A Tentative Approach to Combat Absorption Issues of Acyclovir via the Oral Route",
     "authors": "A Mahmood, R Haneef, A Z. Al Meslamani, et al",
     "venue": "Pharmaceutics, 2022",
@@ -459,21 +468,12 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "The pharmacists’ interventions after a Drug and Therapeutics Committee (DTC) establishment during the COVID-19 pandemic",
-    "authors": "A B. Kassem, A Z. Al Meslamani, D H. Elmaghraby, et al",
-    "venue": "Journal of Pharmaceutical Policy and Practice, 2024",
-    "year": "2024",
-    "cited_by": 11,
-    "link": "https://doi.org/10.1080/20523211.2024.2372040",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Virtual Coaching Delivered by Pharmacists to Prevent COVID-19 Transmission",
-    "authors": "D H. Abdel‐Qader, A Z. Al Meslamani, N Al Mazrouei, et al",
-    "venue": "Hospital Pharmacy, 2021",
-    "year": "2021",
-    "cited_by": 11,
-    "link": "https://doi.org/10.1177/00185787211032354",
+    "title": "The patterns of herbal medicine use in the United Arab Emirates; A national study",
+    "authors": "N Rashed Al Mazrouei, A Z. Al Meslamani, R Alajeel, et al",
+    "venue": "Pharmacy Practice, 2022",
+    "year": "2022",
+    "cited_by": 10,
+    "link": "https://doi.org/10.18549/pharmpract.2022.3.2698",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -486,12 +486,30 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "Virtual Coaching Delivered by Pharmacists to Prevent COVID-19 Transmission",
+    "authors": "D H. Abdel‐Qader, A Z. Al Meslamani, N Rashed Al Mazrouei, et al",
+    "venue": "Hospital Pharmacy, 2021",
+    "year": "2021",
+    "cited_by": 10,
+    "link": "https://doi.org/10.1177/00185787211032354",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "A Comparative Cross-Sectional Study- Knowledge, behavior and psychological change among Medical and Non-medical Students in Jordan during COVID-19 pandemic",
     "authors": "E Ebraheem Al Jomaa, A Z. Al Meslamani, H Abazid",
     "venue": "Jordan Journal of Pharmaceutical Sciences, 2022",
     "year": "2022",
     "cited_by": 9,
     "link": "https://doi.org/10.35516/jjps.v15i2.320",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Insights into the immunological links between dietary habits and asthma",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Expert Review of Clinical Immunology, 2023",
+    "year": "2023",
+    "cited_by": 9,
+    "link": "https://doi.org/10.1080/1744666x.2023.2277864",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -513,30 +531,12 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Insights into the immunological links between dietary habits and asthma",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Expert Review of Clinical Immunology, 2023",
-    "year": "2023",
-    "cited_by": 8,
-    "link": "https://doi.org/10.1080/1744666x.2023.2277864",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Pharmacy students' knowledge and attitude of prescribing errors",
     "authors": "A Z. Al Meslamani, D H. Abdel‐Qader, A Albassam, et al",
     "venue": "Journal Of Advanced Pharmacy Education And Research, 2021",
     "year": "2021",
     "cited_by": 8,
     "link": "https://doi.org/10.51847/czfm36e",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "The patterns of herbal medicine use in the United Arab Emirates; A national study",
-    "authors": "N Al Mazrouei, A Z. Al Meslamani, R Alajeel, et al",
-    "venue": "Pharmacy Practice, 2022",
-    "year": "2022",
-    "cited_by": 8,
-    "link": "https://doi.org/10.18549/pharmpract.2022.3.2698",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -595,7 +595,7 @@
   },
   {
     "title": "The Effectiveness of Pharmacist-Based Coaching in Improving Breast Cancer-Related Health Behaviors: A Randomized Controlled Trial",
-    "authors": "O Mohamed Ibrahim, N A. El-Bassiouny, E Abdelhameed Dergham, et al",
+    "authors": "O Mohamed Ibrahim, N A. El‐Bassiouny, E Abdelhameed Dergham, et al",
     "venue": "Pharmacy Practice, 2022",
     "year": "2022",
     "cited_by": 7,
@@ -640,7 +640,7 @@
   },
   {
     "title": "A novel educational approach for improving medication-related problems in community pharmacies",
-    "authors": "N Al Mazrouei, R M. Ibrahim, A Z. Al Meslamani, et al",
+    "authors": "N Rashed Al Mazrouei, R M. Ibrahim, A Z. Al Meslamani, et al",
     "venue": "Research in Social and Administrative Pharmacy, 2021",
     "year": "2021",
     "cited_by": 5,
@@ -684,6 +684,15 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "Exploring knowledge, attitudes, and preventive practices related to dengue fever control: a cross-sectional study of 1,016 individuals",
+    "authors": "A S. Jarab, W A. Al-Qerem, A Z. Al Meslamani, et al",
+    "venue": "Pathogens and Global Health, 2026",
+    "year": "2026",
+    "cited_by": 5,
+    "link": "https://doi.org/10.1080/20477724.2026.2621706",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "How climate change influences pathogen transmission",
     "authors": "A Z. Al Meslamani",
     "venue": "Pathogens and Global Health, 2023",
@@ -721,7 +730,7 @@
   },
   {
     "title": "Assessment of a new strategy for catalyzing deprescribing in community pharmacies",
-    "authors": "O Mohamed Ibrahim, N Al Mazrouei, A Z. Al Meslamani, et al",
+    "authors": "O Mohamed Ibrahim, N Rashed Al Mazrouei, A Z. Al Meslamani, et al",
     "venue": "Journal of the American Pharmacists Association, 2021",
     "year": "2021",
     "cited_by": 4,
@@ -756,12 +765,12 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Exploring knowledge, attitudes, and preventive practices related to dengue fever control: a cross-sectional study of 1,016 individuals",
-    "authors": "A S. Jarab, W A. Al-Qerem, A Z. Al Meslamani, et al",
-    "venue": "Pathogens and Global Health, 2026",
-    "year": "2026",
-    "cited_by": 4,
-    "link": "https://doi.org/10.1080/20477724.2026.2621706",
+    "title": "Advances in type 2-high asthma therapy: what remains missing?",
+    "authors": "A Z. Al Meslamani, A S. Jarab, A Elrefae",
+    "venue": "Expert Review of Respiratory Medicine, 2025",
+    "year": "2025",
+    "cited_by": 3,
+    "link": "https://doi.org/10.1080/17476348.2025.2569844",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -789,15 +798,6 @@
     "year": "2022",
     "cited_by": 3,
     "link": "https://doi.org/10.1177/00185787211073506",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Beyond resistance: assessing sulbactam-durlobactam’s role in today’s clinical landscape",
-    "authors": "A Z. Al Meslamani",
-    "venue": "Expert Review of Anti-infective Therapy, 2024",
-    "year": "2024",
-    "cited_by": 3,
-    "link": "https://doi.org/10.1080/14787210.2024.2351026",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -829,7 +829,7 @@
   },
   {
     "title": "Integrating Large Language Models Into UAE Community Pharmacies: Pharmacists′ Perspectives on Benefits, Concerns, and Implementation Barriers",
-    "authors": "A S. Jarab, A Z. Al Meslamani, W Al-Qerem, et al",
+    "authors": "A S. Jarab, A Z. Al Meslamani, W A. Al-Qerem, et al",
     "venue": "International Journal of Telemedicine and Applications, 2026",
     "year": "2026",
     "cited_by": 3,
@@ -864,15 +864,6 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
-    "title": "Advances in type 2-high asthma therapy: what remains missing?",
-    "authors": "A Z. Al Meslamani, A S. Jarab, A Elrefae",
-    "venue": "Expert Review of Respiratory Medicine, 2025",
-    "year": "2025",
-    "cited_by": 2,
-    "link": "https://doi.org/10.1080/17476348.2025.2569844",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
     "title": "Assessing the economic impact of digital endpoints on medication adherence",
     "authors": "A Z. Al Meslamani, N Li",
     "venue": "Expert Review of Pharmacoeconomics & Outcomes Research, 2024",
@@ -900,6 +891,24 @@
     "author_id": "usUecnoAAAAJ"
   },
   {
+    "title": "Beyond resistance: assessing sulbactam-durlobactam’s role in today’s clinical landscape",
+    "authors": "A Z. Al Meslamani",
+    "venue": "Expert Review of Anti-infective Therapy, 2024",
+    "year": "2024",
+    "cited_by": 2,
+    "link": "https://doi.org/10.1080/14787210.2024.2351026",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
+    "title": "Digital twins in precision pharmacotherapy: emerging applications, challenges, and future directions",
+    "authors": "A S. Jarab, W A. Al-Qerem, H Jarab, et al",
+    "venue": "Frontiers in Digital Health, 2026",
+    "year": "2026",
+    "cited_by": 2,
+    "link": "https://doi.org/10.3389/fdgth.2026.1881217",
+    "author_id": "usUecnoAAAAJ"
+  },
+  {
     "title": "Spatially resolved airway niches: mapping epithelial–immune microenvironments in asthma",
     "authors": "M Sakkal, A S. Jarab, A Z. Al Meslamani",
     "venue": "Expert Review of Respiratory Medicine, 2025",
@@ -910,7 +919,7 @@
   },
   {
     "title": "The effect of educational interventions on medication dispensing errors: a randomised controlled trial in community pharmacies in Jordan",
-    "authors": "D H. Abdel‐Qader, A Z. Al Meslamani, N Al Mazrouei, et al",
+    "authors": "D H. Abdel‐Qader, A Z. Al Meslamani, N Rashed Al Mazrouei, et al",
     "venue": "Drugs & Therapy Perspectives, 2021",
     "year": "2021",
     "cited_by": 2,
@@ -991,7 +1000,7 @@
   },
   {
     "title": "Community Pharmacists’ Role in Palliative Care: Evaluating Knowledge, Attitudes, Practices, and Perceived Barriers in the UAE",
-    "authors": "A Jarab, W Al-Qerem, R Elsherif, et al",
+    "authors": "A Jarab, W A. Al-Qerem, R Elsherif, et al",
     "venue": "Journal of Multidisciplinary Healthcare, 2026",
     "year": "2026",
     "cited_by": 1,
@@ -1005,15 +1014,6 @@
     "year": "2026",
     "cited_by": 1,
     "link": "https://doi.org/10.1080/14712598.2026.2727673",
-    "author_id": "usUecnoAAAAJ"
-  },
-  {
-    "title": "Digital twins in precision pharmacotherapy: emerging applications, challenges, and future directions",
-    "authors": "A S. Jarab, W Al-Qerem, H Jarab, et al",
-    "venue": "Frontiers in Digital Health, 2026",
-    "year": "2026",
-    "cited_by": 1,
-    "link": "https://doi.org/10.3389/fdgth.2026.1881217",
     "author_id": "usUecnoAAAAJ"
   },
   {
@@ -1162,7 +1162,7 @@
   },
   {
     "title": "Factors associated with low-density lipoprotein control in outpatients with myocardial infarction: A hospital-based study",
-    "authors": "A S. Jarab, W A. Al-Qerem, R Mansour, et al",
+    "authors": "A S. Jarab, W A. Al-Qerem, R A. Mansour, et al",
     "venue": "PLoS ONE, 2026",
     "year": "2026",
     "cited_by": 0,
@@ -1243,7 +1243,7 @@
   },
   {
     "title": "Point-of-care testing in UAE community pharmacies: adoption, operational practices, and quality challenges",
-    "authors": "A S. Jarab, W Al-Qerem, A Z. Al Meslamani, et al",
+    "authors": "A S. Jarab, W A. Al-Qerem, A Z. Al Meslamani, et al",
     "venue": "Frontiers in Medicine, 2026",
     "year": "2026",
     "cited_by": 0,
